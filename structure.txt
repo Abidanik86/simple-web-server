@@ -1,0 +1,9 @@
+simple-fiber-server/
+├─ go.mod
+├─ main.go
+├─ routes/
+│  └─ routes.go
+├─ handlers/
+│  └─ user_handler.go
+└─ public/
+   └─ index.html
